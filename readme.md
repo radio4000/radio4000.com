@@ -1,10 +1,12 @@
+> Hello, a note: this used to be the main app on radio4000.com. Since April 2026 is it replaced by https://github.com/radio4000/r4-svelte/. Read more on https://blog.radio4000.com/posts/2026-update/
+
+---
+
 # Radio4000
 
-This repository is is auto deployed to https://radio4000.com. 
+This website wraps the `<r4-app>` [@radio4000/components](https://github.com/radio4000/components) and renders it inside the `index.html` page.
 
-You can also use it to host your own Radio4000 front-end. See deployment below.
-
-The `index.html` imports all [@radio4000/components](https://github.com/radio4000/components) and renders the `<r4-app>` component.
+You can also use it to host your own Radio4000 front-end, see deployment below.
 
 ## Local development
 
@@ -12,6 +14,8 @@ The `index.html` imports all [@radio4000/components](https://github.com/radio400
 - Run `npm run dev`, if you have `node` (js) installed (or any other static file server, in the current directory).
 
 ## Deployment
+
+This repository is is auto deployed to https://v2.radio4000.com. 
 
 To deploy on a live domain:
 
